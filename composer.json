@@ -2,7 +2,7 @@
     "name": "afea/filament-popup",
     "description": "Popup module for the Afea Filament CMS package ecosystem: content popups with trigger rules and target-page matching.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "keywords": [
         "afea",
         "laravel",
